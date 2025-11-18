@@ -32,7 +32,7 @@ Upload a PDF, index it using embeddings, and ask natural-language questions.
 
 Python Packages:
 
- `pip install streamlit requests langchain-ollama langchain-core langchain-text-splitters langchain-community langchain-chroma`
+    pip install streamlit requests langchain-ollama langchain-core langchain-text-splitters langchain-community langchain-chroma
 
 Ollama models (Recommended for this use case, can use other models with the script as well):
 
